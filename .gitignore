@@ -1,0 +1,11 @@
+# Rust / Cargo build artifacts
+/target
+Cargo.lock
+
+# Local ad-hoc database files
+*.db
+*.localdb
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db

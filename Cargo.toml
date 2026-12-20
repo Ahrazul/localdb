@@ -1,0 +1,12 @@
+[package]
+name = "localdb"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight, persistent, Bitcask-style file-based key-value database engine in pure Rust."
+readme = "README.md"
+publish = false
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
